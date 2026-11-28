@@ -1,0 +1,12 @@
+{
+  "name": "taskboard",
+  "version": "1.0.0",
+  "description": "A tiny kanban board built by a Claude Code agent team (5 agents, 1 app).",
+  "type": "module",
+  "private": true,
+  "engines": { "node": ">=20" },
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test tests/*.test.js"
+  }
+}
