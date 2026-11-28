@@ -1,5 +1,15 @@
 # 5 AI agents, 1 app: Claude Code agent teams
 
+![TaskBoard, light theme](docs/taskboard-light.png)
+
+*The reference build on the `solution` branch: what the team should end up with.*
+
+<details><summary>Dark theme</summary>
+
+![TaskBoard, dark theme](docs/taskboard-dark.png)
+
+</details>
+
 Demo for the Thetips4you video **"5 AI Agents Built This App: Claude Code Agent Teams"**.
 One lead and 4 teammates (backend, frontend, tester, devops) build **TaskBoard**, a small kanban app, in parallel.
 

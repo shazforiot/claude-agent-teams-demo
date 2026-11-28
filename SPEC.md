@@ -22,9 +22,18 @@ A card is `{"id": "<string>", "title": "<string>", "column": "todo|doing|done", 
 
 ## Web UI (`web/`)
 
-- One page: a header "TaskBoard", an input + "Add" button, and three columns with their card counts.
-- Each card shows its title and buttons to move it left/right and to delete it.
-- It talks only to the API above with `fetch`. Plain HTML, CSS and JavaScript.
+It should look like a product, not a homework page. Plain HTML, CSS and JavaScript, no frameworks, no CDN.
+
+- Header: an app icon (`web/favicon.svg`, also the tab icon), "TaskBoard", the tagline "Built by a team of 5 AI agents",
+  a progress bar "3 of 8 done" and a light/dark theme toggle (remembered in `localStorage`, defaults to the OS setting).
+- A wide "What needs doing?" input with an accent "Add card" button (coral `#D97757`). Enter adds the card.
+- Three columns with a coloured dot and a count pill: To do (indigo), Doing (amber), Done (green, titles struck through).
+- Cards: title, a short id (`#29aa`) and age ("5m ago"), a coloured left edge, a soft shadow and a pop-in animation.
+  On hover: move left / move right / delete buttons.
+- Drag a card onto another column to move it. Double-click a title to rename it (Enter saves, Escape cancels).
+- An empty column shows "Drop a card here". API errors appear in a small toast at the bottom.
+- Works in both themes, stacks into one column under 860 px, respects `prefers-reduced-motion`.
+- It talks only to the API above with `fetch`.
 
 ## Tests (`tests/`)
 
